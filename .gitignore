@@ -1,0 +1,6 @@
+# Manifest.toml is intentionally committed so every student resolves identical
+# package versions and grading reproduces what they saw. Do not gitignore it.
+.DS_Store
+*.jl.cov
+*.jl.*.cov
+/tmp/
